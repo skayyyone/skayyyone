@@ -18,17 +18,7 @@ Building scalable backend services, REST APIs, and automated enterprise systems.
 
 💬 Ask me about FastAPI, ASP.NET Core, API design, or enterprise automation.
 
-🛠️ Tech Stack
-
-Languages
-
-Backend & Frameworks
-
-Databases & Tools
-
-📊 GitHub Stats
-
-📫 Let's Connect
+📫 Let's Connect - www.linkedin.com/in/shubhkishor
 
 If you'd like to collaborate on a project, talk about backend architecture, or just say hi, feel free to reach out!
 
